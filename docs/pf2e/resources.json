@@ -1,0 +1,70 @@
+{
+  "resources": [
+    {
+      "id": "lion_badge__tok_",
+      "name": "Lion Badge",
+      "path": "resources/item_lion_badge_tok.rpg",
+      "updated_at": "2026-04-20T18:19:34.416980+00:00"
+    },
+    {
+      "id": "seeking_bracelets__tok_",
+      "name": "Seeking Bracelets",
+      "path": "resources/item_seeking_bracelets_tok.rpg",
+      "updated_at": "2026-04-20T18:19:34.417180+00:00"
+    },
+    {
+      "id": "gritty_wheeze__tok_",
+      "name": "Gritty Wheeze",
+      "path": "resources/spell_gritty_wheeze_tok.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    },
+    {
+      "id": "ngaja__tok_",
+      "name": "Ngaja",
+      "path": "resources/monster_ngaja_tok.rpg",
+      "updated_at": "2026-04-15T14:13:12.488645"
+    },
+    {
+      "id": "tok",
+      "name": "source_tok",
+      "path": "resources/source_source_tok.rpg",
+      "updated_at": "2026-03-23T01:11:35.851311"
+    },
+    {
+      "id": "bubbling_scale__tok_",
+      "name": "Bubbling Scale",
+      "path": "resources/item_bubbling_scale_tok.rpg",
+      "updated_at": "2026-04-20T18:19:34.416787+00:00"
+    },
+    {
+      "id": "wordreaper__tok_",
+      "name": "Wordreaper",
+      "path": "resources/item_wordreaper_tok.rpg",
+      "updated_at": "2026-04-20T18:19:34.417427+00:00"
+    },
+    {
+      "id": "gusa__tok_",
+      "name": "Gusa",
+      "path": "resources/monster_gusa_tok.rpg",
+      "updated_at": "2026-04-15T14:13:12.488645"
+    },
+    {
+      "id": "river_devil__tok_",
+      "name": "River Devil",
+      "path": "resources/monster_river_devil_tok.rpg",
+      "updated_at": "2026-04-15T14:13:12.488645"
+    },
+    {
+      "id": "jubo__tok_",
+      "name": "Jubo",
+      "path": "resources/monster_jubo_tok.rpg",
+      "updated_at": "2026-04-15T14:13:12.488645"
+    },
+    {
+      "id": "nettleskin__tok_",
+      "name": "Nettleskin",
+      "path": "resources/spell_nettleskin_tok.rpg",
+      "updated_at": "2026-04-15T14:24:10.661932"
+    }
+  ]
+}

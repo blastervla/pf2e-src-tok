@@ -1,0 +1,14 @@
+{
+  "pack": {
+    "key": "pf2e-src-tok",
+    "title": "PF2e Source: Threshold of Knowledge",
+    "description": "PF2e content pack for source Threshold of Knowledge.",
+    "sources": [
+      "tok"
+    ]
+  },
+  "counts": {
+    "resource_instances": 10,
+    "source_instances": 1
+  }
+}
